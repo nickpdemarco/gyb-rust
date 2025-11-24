@@ -1,0 +1,38 @@
+[package]
+name = "gyb"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "Generate Your Boilerplate - Rust edition. A template processor that executes embedded Rust code."
+documentation = "https://docs.rs/gyb"
+homepage = "https://github.com/nickpdemarco/gyb-rust"
+readme = "../README.md"
+keywords = ["template", "code-generation", "gyb", "boilerplate", "codegen"]
+categories = ["development-tools", "template-engine", "command-line-utilities"]
+
+[lib]
+name = "gyb"
+path = "src/lib.rs"
+
+[[bin]]
+name = "gyb"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+clap = { version = "4.5", features = ["derive"] }
+gyb-core = { version = "0.1.0", path = "../gyb-core" }
+gyb-derive = { version = "0.1.0", path = "../gyb-derive", optional = true }
+proc-macro2.workspace = true
+syn.workspace = true
+uuid = { version = "1.11", features = ["v4"] }
+
+[dev-dependencies]
+tempfile = "3.8"
+
+[features]
+default = ["derive"]
+derive = ["dep:gyb-derive"]

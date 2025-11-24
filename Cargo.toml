@@ -1,0 +1,18 @@
+[workspace]
+members = ["gyb-core", "gyb", "gyb-derive"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+authors = ["Nick DeMarco"]
+repository = "https://github.com/nickpdemarco/gyb-rust"
+rust-version = "1.70"
+
+[workspace.dependencies]
+# Shared dependencies across workspace
+anyhow = "1.0"
+syn = { version = "2.0", features = ["full", "parsing", "visit", "extra-traits"] }
+proc-macro2 = "1.0"
+quote = "1.0"

@@ -1,0 +1,23 @@
+[package]
+name = "gyb-derive"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "Derive macro for gyb template processor"
+documentation = "https://docs.rs/gyb-derive"
+homepage = "https://github.com/nickpdemarco/gyb-rust"
+readme = "../README.md"
+keywords = ["template", "code-generation", "gyb", "proc-macro", "derive"]
+categories = ["development-tools"]
+
+[lib]
+proc-macro = true
+
+[dependencies]
+gyb-core = { version = "0.1.0", path = "../gyb-core" }
+syn.workspace = true
+quote.workspace = true
+proc-macro2.workspace = true

@@ -1,0 +1,20 @@
+[package]
+name = "gyb-core"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "Core parsing functionality for gyb template processor"
+documentation = "https://docs.rs/gyb-core"
+homepage = "https://github.com/nickpdemarco/gyb-rust"
+readme = "../README.md"
+keywords = ["template", "code-generation", "gyb", "boilerplate", "codegen"]
+categories = ["development-tools", "template-engine"]
+
+[dependencies]
+anyhow.workspace = true
+syn.workspace = true
+proc-macro2.workspace = true
+quote.workspace = true

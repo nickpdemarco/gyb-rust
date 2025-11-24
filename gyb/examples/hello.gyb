@@ -1,0 +1,4 @@
+Hello, ${self.name}!
+% if self.count > 0 {
+You have ${self.count} items.
+% }
